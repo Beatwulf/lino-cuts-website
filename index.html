@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lino Cuts: AI hairstyle matching for barbers</title>
+  <meta name="description" content="Lino Cuts scans a client's face, matches the hairstyles that suit it, and previews the cut live and with AI before the clippers come out.">
+  <meta name="theme-color" content="#0F0F0F">
+  <meta property="og:title" content="Lino Cuts: the right cut for every face">
+  <meta property="og:description" content="Face-shape scan, top 5 style matches and AI try-on, in one Android app for barbers.">
+  <meta property="og:image" content="assets/app_logo.png">
+  <link rel="icon" href="assets/app_logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="assets/app_logo.png" alt="" width="36" height="36">
+        <span>Lino Cuts</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#download" class="btn btn-small">Download</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="spark">✦</span> AI face match for barbers</p>
+          <h1>The right cut<br>for every face.</h1>
+          <p class="lead">
+            Lino Cuts scans a client's face, ranks the hairstyles that suit it,
+            and previews the cut live and with AI before the clippers come out.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary js-download" href="downloads/lino-cuts.apk" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" /></svg>
+              Download for Android
+            </a>
+            <a class="btn btn-ghost" href="#how">See how it works</a>
+          </div>
+          <ul class="facts">
+            <li><strong>6</strong><span>face shapes</span></li>
+            <li><strong>12</strong><span>hairstyles</span></li>
+            <li><strong>11</strong><span>hair colours</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="phone">
+            <div class="phone-screen">
+              <img class="phone-photo" src="assets/male_textured_crop.jpg" alt="">
+              <div class="phone-tint"></div>
+              <div class="scan-frame"><span class="scan-line"></span></div>
+              <div class="phone-top">
+                <span class="pill pill-accent">Oval face · 92%</span>
+              </div>
+              <div class="phone-bottom">
+                <p class="phone-style">Textured Crop <span class="badge">★ Best match</span></p>
+                <div class="strip">
+                  <img src="assets/all_crewcut.jpg" alt="">
+                  <img class="active" src="assets/male_textured_crop.jpg" alt="">
+                  <img src="assets/male_gray_taper_fade.jpg" alt="">
+                </div>
+                <div class="phone-buttons">
+                  <span>Rescan</span>
+                  <span class="primary">✦ Generate look</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="float-card float-a">
+            <span class="float-label">Top match</span>
+            <strong>87% match</strong>
+            <small>✓ Suits oval face · ✓ Low upkeep</small>
+          </div>
+          <div class="float-card float-b">
+            <span class="float-label">Hair read</span>
+            <strong>Medium · Wavy</strong>
+            <small>Density: thick</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <p class="eyebrow">What it does</p>
+        <h2>From face scan to finished look, in one app.</h2>
+        <div class="feature-grid">
+          <article class="feature">
+            <div class="icon">◎</div>
+            <h3>Live face-shape scan</h3>
+            <p>Reads the face through the front camera and sorts it into oval, round, square, heart, diamond or oblong, with a confidence score.</p>
+          </article>
+          <article class="feature">
+            <div class="icon">≋</div>
+            <h3>Hair analysis</h3>
+            <p>Estimates the client's current hair length, texture, density and condition, because a barber can cut shorter but never longer.</p>
+          </article>
+          <article class="feature">
+            <div class="icon">★</div>
+            <h3>Top 5 matches, explained</h3>
+            <p>Ranks every style by face shape, hair, lifestyle, upkeep and age, and shows the reasons behind each match score.</p>
+          </article>
+          <article class="feature">
+            <div class="icon">◐</div>
+            <h3>Live try-on and colour</h3>
+            <p>Swipe through styles drawn on the client's head in real time, and preview 11 hair colours from jet black to platinum.</p>
+          </article>
+          <article class="feature">
+            <div class="icon">✦</div>
+            <h3>AI before and after</h3>
+            <p>Generates a realistic photo of the chosen cut on the client in about 10 to 20 seconds, with a before/after switch.</p>
+          </article>
+          <article class="feature">
+            <div class="icon">☰</div>
+            <h3>Client logbook</h3>
+            <p>Saves each client's photo, face shape and chosen style to the cloud, with search, so the next visit starts where the last one ended.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how" class="section section-alt">
+      <div class="container">
+        <p class="eyebrow">How it works</p>
+        <h2>Three steps in the chair.</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-no">1</span>
+            <h3>Client details</h3>
+            <p>Enter the client's name and age, and pick their lifestyle and how much upkeep they want.</p>
+          </li>
+          <li>
+            <span class="step-no">2</span>
+            <h3>Face scan</h3>
+            <p>The client looks at the camera for a few seconds. The app reads face shape and hair, then lines up the best matches.</p>
+          </li>
+          <li>
+            <span class="step-no">3</span>
+            <h3>AI try-on</h3>
+            <p>Preview the favourite live, generate the AI look, and save it to the logbook when the client says yes.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Lookbook -->
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">Lookbook</p>
+        <h2>Styles the app can match and try on.</h2>
+      </div>
+      <div class="lookbook" aria-label="Hairstyle examples">
+        <figure><img src="assets/all_buzz_cut.jpg" alt="Buzz cut" loading="lazy"><figcaption>Buzz Cut</figcaption></figure>
+        <figure><img src="assets/all_crewcut.jpg" alt="Crew cut" loading="lazy"><figcaption>Crew Cut</figcaption></figure>
+        <figure><img src="assets/male_textured_crop.jpg" alt="Textured crop" loading="lazy"><figcaption>Textured Crop</figcaption></figure>
+        <figure><img src="assets/male_gray_taper_fade.jpg" alt="Taper fade" loading="lazy"><figcaption>Taper Fade</figcaption></figure>
+        <figure><img src="assets/male_textured_comma.jpg" alt="Textured comma" loading="lazy"><figcaption>Textured Comma</figcaption></figure>
+        <figure><img src="assets/male_wavy_undercut.jpg" alt="Wavy undercut" loading="lazy"><figcaption>Wavy Undercut</figcaption></figure>
+        <figure><img src="assets/all_messy_tapered_fade.jpg" alt="Messy tapered fade" loading="lazy"><figcaption>Messy Tapered Fade</figcaption></figure>
+        <figure><img src="assets/all_dreadlocks.jpg" alt="Dreadlocks" loading="lazy"><figcaption>Dreadlocks</figcaption></figure>
+        <figure><img src="assets/all_hippie_wave.jpg" alt="Hippie wave" loading="lazy"><figcaption>Hippie Wave</figcaption></figure>
+        <figure><img src="assets/all_highlight_pixie_cut.jpg" alt="Pixie cut" loading="lazy"><figcaption>Pixie Cut</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- Download -->
+    <section id="download" class="section">
+      <div class="container">
+        <div class="download-card">
+          <div class="download-copy">
+            <img src="assets/app_logo.png" alt="" width="64" height="64" class="download-logo">
+            <h2>Get Lino Cuts for Android</h2>
+            <p class="lead">Install it straight from this page. No app store needed.</p>
+            <a class="btn btn-primary btn-large js-download" href="downloads/lino-cuts.apk" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" /></svg>
+              Download APK
+            </a>
+            <p class="meta"><span class="js-version">Version 1.0.1</span> · <span class="js-size">Android 7.0 or newer</span></p>
+          </div>
+          <ol class="install-steps">
+            <li><strong>Download</strong> the APK on the Android phone.</li>
+            <li><strong>Open</strong> the file from your notifications or the Downloads folder.</li>
+            <li>If asked, <strong>allow installs</strong> from your browser ("Install unknown apps"), then tap <strong>Install</strong>.</li>
+            <li><strong>Open Lino Cuts</strong> and allow the camera when it asks.</li>
+          </ol>
+        </div>
+        <p class="note">Lino Cuts is for Android phones only. There is no iPhone version.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section-alt">
+      <div class="container narrow">
+        <p class="eyebrow">FAQ</p>
+        <h2>Questions</h2>
+        <details>
+          <summary>Why does my phone warn me when I install it?</summary>
+          <p>Android shows this for any app installed from outside the Play Store. Allow it for your browser once, install, and you can turn the setting off again afterwards.</p>
+        </details>
+        <details>
+          <summary>Is the face scan done online?</summary>
+          <p>No. The face-shape scan, hair reading and live try-on run on the phone. Only the AI try-on sends the photo to the AI hairstyle service to generate the new look.</p>
+        </details>
+        <details>
+          <summary>Does it need internet?</summary>
+          <p>Scanning and the live try-on work offline. The AI try-on and the client logbook need a connection.</p>
+        </details>
+        <details>
+          <summary>Where are client records and photos kept?</summary>
+          <p>In the cloud, not on the phone. Each saved client, with their photo, goes to secure cloud storage that only your phone can open, so nothing piles up on the device.</p>
+        </details>
+        <details>
+          <summary>Which phones does it work on?</summary>
+          <p>Android 7.0 or newer with a front camera. A recent phone gives the smoothest live preview.</p>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#top" class="brand">
+        <img src="assets/app_logo.png" alt="" width="28" height="28">
+        <span>Lino Cuts</span>
+      </a>
+      <p>Real-time AI hairstyle recommendation using face-shape analysis.</p>
+      <p class="copy">© <span id="year">2026</span> Lino Cuts</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
