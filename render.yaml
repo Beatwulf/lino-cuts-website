@@ -1,0 +1,16 @@
+# Render Blueprint: Render → New → Blueprint → pick this repo → Apply.
+services:
+  - type: web
+    name: lino-cuts-website
+    runtime: static
+    branch: main
+    buildCommand: ""
+    staticPublishPath: .
+    autoDeploy: true
+    headers:
+      - path: /*.apk
+        name: Content-Type
+        value: application/vnd.android.package-archive
+      - path: /*.apk
+        name: Content-Disposition
+        value: attachment; filename=lino-cuts.apk
