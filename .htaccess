@@ -1,0 +1,5 @@
+# Hostinger (Apache/LiteSpeed): phones recognise the download as an Android app.
+AddType application/vnd.android.package-archive .apk
+<FilesMatch "\.apk$">
+  Header set Content-Disposition "attachment; filename=lino-cuts.apk"
+</FilesMatch>
