@@ -2,7 +2,7 @@
 // APK_URL can be the file in this site (downloads/lino-cuts.apk) or a full
 // link, e.g. a GitHub Release asset, if the APK is too big for the repo.
 const APK_URL = "downloads/lino-cuts.apk";
-const VERSION = "1.1.4";
+const VERSION = "1.1.5";
 const SIZE = "64 MB"; // e.g. "52 MB"; leave empty to hide
 
 document.querySelectorAll(".js-download").forEach((a) => {
