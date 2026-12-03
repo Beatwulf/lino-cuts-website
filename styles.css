@@ -228,7 +228,7 @@ h2 { font-size: clamp(30px, 4vw, 44px); font-weight: 800; line-height: 1.1; max-
   border-radius: 22px; background: rgba(0, 0, 0, 0.28); border: 1px solid rgba(255, 255, 255, 0.08);
   display: grid; gap: 16px;
 }
-.install-steps li { counter-increment: step; display: grid; grid-template-columns: 30px 1fr; gap: 12px; color: rgba(255, 255, 255, 0.78); font-size: 15px; }
+.install-steps li { counter-increment: step; display: grid; grid-template-columns: 30px 1fr; gap: 12px; align-items: center; line-height: 1.5; color: rgba(255, 255, 255, 0.78); font-size: 15px; }
 .install-steps li::before {
   content: counter(step);
   width: 28px; height: 28px; border-radius: 50%;
